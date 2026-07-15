@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "wiki": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@bullet/wiki-mcp",
+        "--mount",
+        "project:./wiki:rw"
+      ]
+    }
+  }
+}
